@@ -5,3 +5,4 @@
 4. (1):[Default] Use HKY85 and MG94xHKY85.
 5. (4):[Estimate + CI] Estimate dN/dS and a 95% confidence interval from data (slower).
 6. (11):[MEME] Mixed effects model of evolution to search for evidence of episodic selection at indvidual sites [EXPERIMENTAL, March 2011]
+7. Significance level 0.05
